@@ -5803,5 +5803,36 @@
     "units": 1,
     "result": "loss",
     "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-11-28-porter-zubac-parlay",
+    "date": "2026-11-28",
+    "pick": "2-Leg NBA Parlay: Michael Porter Jr. 19+ Pts / Ivica Zubac 20+ Pts+Reb",
+    "sport": "NBA",
+    "odds": 114,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-28-fifita-liberty-jennings-parlay",
+    "date": "2026-11-28",
+    "pick": "3-Leg CFB Parlay: Noah Fifita 250+ Pass Yards / Liberty 175+ Total Rush Yards / Kevin Jennings 225+ Pass Yards",
+    "sport": "NCAAF",
+    "odds": 157,
+    "units": 1.2739,
+    "stake": 2,
+    "result": "win",
+    "notes": "2 Unit Play · Premium · Cashed out 4u (+2u)"
+  },
+  {
+    "id": "2026-11-28-maxey-eason-zubac-live-parlay",
+    "date": "2026-11-28",
+    "pick": "3-Leg NBA Live Parlay: Tyrese Maxey 20+ Pts / Tari Eason 25+ Pts+Reb / Ivica Zubac 25+ Pts+Reb",
+    "sport": "NBA",
+    "odds": 236,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium"
   }
 ]
