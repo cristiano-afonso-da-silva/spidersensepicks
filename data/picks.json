@@ -5834,5 +5834,95 @@
     "units": 1,
     "result": "loss",
     "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-11-29-croskey-merritt-gordon-meyers-parlay",
+    "date": "2026-11-29",
+    "pick": "3-Leg NFL Parlay: Jacory Croskey-Merritt 40+ Rush Yards / Ollie Gordon II 50+ Rush Yards / Jakobi Meyers 4+ Receptions",
+    "sport": "NFL",
+    "odds": 136,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-robinson-collins-parlay",
+    "date": "2026-11-29",
+    "pick": "2-Leg NFL Parlay: Bijan Robinson 60+ Rush Yards / Nico Collins 50+ Rec Yards",
+    "sport": "NFL",
+    "odds": 112,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-smith-njigba-diggs-parlay",
+    "date": "2026-11-29",
+    "pick": "2-Leg NFL Parlay: Jaxon Smith-Njigba 80+ Rec Yards / Stefon Diggs 30+ Rec Yards",
+    "sport": "NFL",
+    "odds": 103,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-rodriguez-chase-touchdowns-parlay",
+    "date": "2026-11-29",
+    "pick": "2-Leg NFL Parlay: Chris Rodriguez Jr. Anytime TD / Ja'Marr Chase Anytime TD",
+    "sport": "NFL",
+    "odds": 175,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-henry-mccaffrey-touchdowns-parlay",
+    "date": "2026-11-29",
+    "pick": "2-Leg NFL Parlay: Derrick Henry Anytime TD / Christian McCaffrey Anytime TD",
+    "sport": "NFL",
+    "odds": 174,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-stewart-lendeborg-parlay",
+    "date": "2026-11-29",
+    "pick": "2-Leg NBA Parlay: Isaiah Stewart Over 3.5 Reb / Yaxel Lendeborg Over 3.5 Ast",
+    "sport": "NBA",
+    "odds": 224,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-pollard-sabonis-mixed-parlay",
+    "date": "2026-11-29",
+    "pick": "2-Leg Mixed Parlay: Tony Pollard Over 16.5 Rec Yards / Domantas Sabonis Over 4.5 Ast",
+    "sport": "Mixed",
+    "odds": 233,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-judkins-jeanty-fannin-parlay",
+    "date": "2026-11-29",
+    "pick": "3-Leg NFL Parlay: Quinshon Judkins 50+ Rush Yards / Ashton Jeanty 50+ Rush+Rec Yards / Harold Fannin Jr. 20+ Rec Yards",
+    "sport": "NFL",
+    "odds": 142,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-29-bane-jokic-morant-live-parlay",
+    "date": "2026-11-29",
+    "pick": "3-Leg NBA Live Parlay: Desmond Bane 25+ Pts / Nikola Jokic 20+ Pts / Ja Morant 20+ Pts+Ast",
+    "sport": "NBA",
+    "odds": 174,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium"
   }
 ]
