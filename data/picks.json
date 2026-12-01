@@ -5924,5 +5924,115 @@
     "units": 1,
     "result": "win",
     "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-11-30-smith-mcmillan-mixed-parlay",
+    "date": "2026-11-30",
+    "pick": "2-Leg Mixed Parlay: Jabari Smith Jr. 20+ Pts+Reb / Tetairoa McMillan 5+ Receptions",
+    "sport": "Mixed",
+    "odds": 204,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-30-williams-grimes-parlay",
+    "date": "2026-11-30",
+    "pick": "2-Leg NBA Parlay: Kenrich Williams 8+ Pts / Quentin Grimes 8+ Pts",
+    "sport": "NBA",
+    "odds": 148,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-30-irving-hubbard-parlay",
+    "date": "2026-11-30",
+    "pick": "3-Leg NFL Parlay: Bucky Irving ATD / Bucky Irving 60+ Rush Yards / Chuba Hubbard 30+ Rush Yards",
+    "sport": "NFL",
+    "odds": 159,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium · FanDuel"
+  },
+  {
+    "id": "2026-11-30-buccaneers-panthers-total",
+    "date": "2026-11-30",
+    "pick": "Buccaneers @ Panthers Over 43.5",
+    "sport": "NFL",
+    "odds": -109,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-30-penguins",
+    "date": "2026-11-30",
+    "pick": "Pittsburgh Penguins",
+    "sport": "NHL",
+    "odds": -115,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-30-wichita-state-spread",
+    "date": "2026-11-30",
+    "pick": "Wichita State -19.5",
+    "sport": "NBA",
+    "odds": -129,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-30-rockets-spread",
+    "date": "2026-11-30",
+    "pick": "Houston Rockets -6.5",
+    "sport": "NBA",
+    "odds": -105,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-30-washington-fears-parlay",
+    "date": "2026-11-30",
+    "pick": "2-Leg NBA Parlay: P.J. Washington 12+ Pts / Jeremiah Fears 6+ Ast",
+    "sport": "NBA",
+    "odds": 208,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-11-30-white-davis-live-parlay",
+    "date": "2026-11-30",
+    "pick": "3-Leg NBA Live Parlay: Coby White 25+ Pts / Anthony Davis 20+ Pts / Anthony Davis 10+ Reb",
+    "sport": "NBA",
+    "odds": 178,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-11-30-vanvleet-doncic-tatum-live-parlay",
+    "date": "2026-11-30",
+    "pick": "4-Leg NBA Live Parlay: Fred VanVleet 10+ Ast / Luka Doncic 8+ Ast / Jayson Tatum 8+ Ast / Jayson Tatum 7+ Reb",
+    "sport": "NBA",
+    "odds": 332,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-11-30-acuff-sabonis-williamson-live-parlay",
+    "date": "2026-11-30",
+    "pick": "3-Leg NBA Live Parlay: Darius Acuff Jr. 30+ Pts / Domantas Sabonis 10+ Reb / Zion Williamson 25+ Pts",
+    "sport": "NBA",
+    "odds": 172,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium"
   }
 ]
