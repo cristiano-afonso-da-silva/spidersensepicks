@@ -6034,5 +6034,125 @@
     "units": 1,
     "result": "loss",
     "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-12-01-grizzlies-76ers-total",
+    "date": "2026-12-01",
+    "pick": "Grizzlies @ 76ers Under 226.5",
+    "sport": "NBA",
+    "odds": -112,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-florida-spread",
+    "date": "2026-12-01",
+    "pick": "Florida -3.5",
+    "sport": "NBA",
+    "odds": -110,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-florida-state-spread",
+    "date": "2026-12-01",
+    "pick": "Florida State +5.5",
+    "sport": "NBA",
+    "odds": -110,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-texas-louisville-total",
+    "date": "2026-12-01",
+    "pick": "Texas & Louisville Over 160.5",
+    "sport": "NBA",
+    "odds": -110,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-arkansas-north-carolina-total",
+    "date": "2026-12-01",
+    "pick": "Arkansas & North Carolina Over 152.5",
+    "sport": "NBA",
+    "odds": -110,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-johnson-anunoby-parlay",
+    "date": "2026-12-01",
+    "pick": "2-Leg NBA Parlay: Jalen Johnson Under 20.5 Pts / OG Anunoby 16+ Pts",
+    "sport": "NBA",
+    "odds": 256,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-george-maxey-parlay",
+    "date": "2026-12-01",
+    "pick": "2-Leg NBA Parlay: Keyonte George 6+ Ast / Tyrese Maxey 18+ Pts",
+    "sport": "NBA",
+    "odds": 106,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-embiid-dosunmu-parlay",
+    "date": "2026-12-01",
+    "pick": "2-Leg NBA Parlay: Joel Embiid 23+ Pts / Ayo Dosunmu 12+ Pts",
+    "sport": "NBA",
+    "odds": 108,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-daniels-wagler-parlay",
+    "date": "2026-12-01",
+    "pick": "2-Leg NBA Parlay: Dyson Daniels 14+ Reb+Ast / Keaton Wagler 15+ PRA",
+    "sport": "NBA",
+    "odds": 204,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-morant-adebayo-parlay",
+    "date": "2026-12-01",
+    "pick": "2-Leg NBA Parlay: Ja Morant Under 6.5 Ast / Bam Adebayo 7+ Reb",
+    "sport": "NBA",
+    "odds": 131,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-jerome-alexander-walker-parlay",
+    "date": "2026-12-01",
+    "pick": "2-Leg NBA Parlay: Ty Jerome Under 21.5 Pts / Nickeil Alexander-Walker 15+ Pts",
+    "sport": "NBA",
+    "odds": 131,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-01-barnes-ingram-bridges-live-parlay",
+    "date": "2026-12-01",
+    "pick": "3-Leg NBA Live Parlay: Scottie Barnes 30+ Pts / Brandon Ingram 20+ Pts / Miles Bridges 18+ Pts",
+    "sport": "NBA",
+    "odds": 248,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium"
   }
 ]
