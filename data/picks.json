@@ -6154,5 +6154,85 @@
     "units": 1,
     "result": "loss",
     "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-12-02-jokic-sabonis-parlay",
+    "date": "2026-12-02",
+    "pick": "2-Leg NBA Parlay: Nikola Jokic 9+ Ast / Domantas Sabonis 30+ PRA",
+    "sport": "NBA",
+    "odds": 195,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-02-da-silva-points",
+    "date": "2026-12-02",
+    "pick": "Tristan da Silva 12+ Pts",
+    "sport": "NBA",
+    "odds": -130,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-02-tatum-reid-parlay",
+    "date": "2026-12-02",
+    "pick": "2-Leg NBA Parlay: Jayson Tatum 25+ Pts / Naz Reid 10+ Pts",
+    "sport": "NBA",
+    "odds": -109,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-02-reaves-braun-parlay",
+    "date": "2026-12-02",
+    "pick": "2-Leg NBA Parlay: Austin Reaves 22+ Pts / Christian Braun 19+ PRA",
+    "sport": "NBA",
+    "odds": 229,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-02-nba-eight-leg-live-parlay-567",
+    "date": "2026-12-02",
+    "pick": "8-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 567,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-12-02-nba-five-leg-live-parlay-694",
+    "date": "2026-12-02",
+    "pick": "5-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 694,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-12-02-nba-eight-leg-live-parlay-1099",
+    "date": "2026-12-02",
+    "pick": "8-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 1099,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-12-02-hyland-lopez-wagler-live-parlay",
+    "date": "2026-12-02",
+    "pick": "5-Leg NBA Live Parlay: Bones Hyland 18+ Pts / Brook Lopez 10+ Reb / Keaton Wagler 18+ Pts / Bones Hyland 5+ 3PM / Brook Lopez 20+ Pts",
+    "sport": "NBA",
+    "odds": 625,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium"
   }
 ]
