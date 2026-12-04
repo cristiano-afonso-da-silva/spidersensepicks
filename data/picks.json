@@ -6234,5 +6234,85 @@
     "units": 1,
     "result": "win",
     "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-12-03-george-pra",
+    "date": "2026-12-03",
+    "pick": "Kyshawn George 25+ PRA",
+    "sport": "NBA",
+    "odds": -115,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-03-antetokounmpo-thompson-parlay",
+    "date": "2026-12-03",
+    "pick": "2-Leg NBA Parlay: Giannis Antetokounmpo 48+ PRA / Ausar Thompson 13+ Reb+Ast",
+    "sport": "NBA",
+    "odds": 235,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-03-young-threes",
+    "date": "2026-12-03",
+    "pick": "Trae Young 3+ 3PM",
+    "sport": "NBA",
+    "odds": 152,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-03-morant-points",
+    "date": "2026-12-03",
+    "pick": "Ja Morant 18+ Pts",
+    "sport": "NBA",
+    "odds": -121,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-03-buzelis-points",
+    "date": "2026-12-03",
+    "pick": "Matas Buzelis 20+ Pts",
+    "sport": "NBA",
+    "odds": -102,
+    "units": 0.5,
+    "result": "loss",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-03-mahomes-parkinson-parlay",
+    "date": "2026-12-03",
+    "pick": "2-Leg NFL Parlay: Patrick Mahomes 225+ Pass Yards / Colby Parkinson 20+ Rec Yards",
+    "sport": "NFL",
+    "odds": 175,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-03-kelce-total-williams-mumpfield-parlay",
+    "date": "2026-12-03",
+    "pick": "NFL Parlay: Travis Kelce 3+ Receptions / Under 43.5 / Kyren Williams Under 64.5 Rush+Rec Yards / Konata Mumpfield 2+ Receptions",
+    "sport": "NFL",
+    "odds": 423,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium · Reported as 3 legs; 4 selections supplied"
+  },
+  {
+    "id": "2026-12-03-dybantsa-mitchell-live-parlay",
+    "date": "2026-12-03",
+    "pick": "3-Leg NBA Live Parlay: AJ Dybantsa 35+ PRA / Davion Mitchell 8+ Ast / AJ Dybantsa 10+ Reb",
+    "sport": "NBA",
+    "odds": 145,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium"
   }
 ]
