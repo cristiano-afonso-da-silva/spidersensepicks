@@ -6314,5 +6314,55 @@
     "units": 1,
     "result": "win",
     "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-12-04-castle-rebounds-assists",
+    "date": "2026-12-04",
+    "pick": "Stephon Castle Over 11.5 Reb+Ast",
+    "sport": "NBA",
+    "odds": 100,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-04-okongwu-irving-parlay",
+    "date": "2026-12-04",
+    "pick": "2-Leg NBA Parlay: Onyeka Okongwu 12+ Reb+Ast / Kyrie Irving 9+ Reb+Ast",
+    "sport": "NBA",
+    "odds": 333,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-04-embiid-points-assists",
+    "date": "2026-12-04",
+    "pick": "Joel Embiid 29+ Pts+Ast",
+    "sport": "NBA",
+    "odds": -111,
+    "units": 0.5,
+    "result": "win",
+    "notes": "0.5 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-04-james-alexander-walker-maxey-johnson-live-parlay",
+    "date": "2026-12-04",
+    "pick": "4-Leg NBA Live Parlay: LeBron James 25+ Pts / Nickeil Alexander-Walker 20+ Pts / Tyrese Maxey 4+ Ast / Jalen Johnson 30+ PRA",
+    "sport": "NBA",
+    "odds": 133,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium"
+  },
+  {
+    "id": "2026-12-04-flagg-gafford-harper-live-parlay",
+    "date": "2026-12-04",
+    "pick": "3-Leg NBA Live Parlay: Cooper Flagg 30+ Pts / Daniel Gafford 25+ PRA / Dylan Harper 18+ Pts",
+    "sport": "NBA",
+    "odds": 192,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium"
   }
 ]
