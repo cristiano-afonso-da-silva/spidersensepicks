@@ -6384,5 +6384,105 @@
     "units": 1,
     "result": "loss",
     "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-06-williams-jokic-mixed-parlay",
+    "date": "2026-12-06",
+    "pick": "2-Leg Mixed Parlay: Caleb Williams 175+ Pass Yards / Nikola Jokic 24+ Pts",
+    "sport": "Mixed",
+    "odds": 136,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-06-kraft-dulcich-parlay",
+    "date": "2026-12-06",
+    "pick": "2-Leg NFL Parlay: Tucker Kraft 35+ Rec Yards / Greg Dulcich 20+ Rec Yards",
+    "sport": "NFL",
+    "odds": 210,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-06-black-assists",
+    "date": "2026-12-06",
+    "pick": "Anthony Black 4+ Ast",
+    "sport": "NBA",
+    "odds": -132,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-06-brooks-sabonis-parlay",
+    "date": "2026-12-06",
+    "pick": "2-Leg NBA Parlay: Dillon Brooks 20+ PRA / Domantas Sabonis 12+ Reb",
+    "sport": "NBA",
+    "odds": 252,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-06-vanvleet-ware-parlay",
+    "date": "2026-12-06",
+    "pick": "2-Leg NBA Parlay: Fred VanVleet 20+ PRA / Kel'el Ware 25+ PRA",
+    "sport": "NBA",
+    "odds": 203,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Premium"
+  },
+  {
+    "id": "2026-12-06-nba-five-leg-live-parlay",
+    "date": "2026-12-06",
+    "pick": "5-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 221,
+    "units": 1,
+    "result": "win",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-12-06-nba-six-leg-live-parlay-234",
+    "date": "2026-12-06",
+    "pick": "6-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 234,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-12-06-nba-six-leg-live-parlay-650",
+    "date": "2026-12-06",
+    "pick": "6-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 650,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-12-06-nba-eight-leg-live-parlay",
+    "date": "2026-12-06",
+    "pick": "8-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 994,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
+  },
+  {
+    "id": "2026-12-06-nba-nine-leg-live-parlay",
+    "date": "2026-12-06",
+    "pick": "9-Leg NBA Live Parlay",
+    "sport": "NBA",
+    "odds": 1461,
+    "units": 1,
+    "result": "loss",
+    "notes": "1 Unit Play · Live Bet · Premium · Individual selections not supplied"
   }
 ]
